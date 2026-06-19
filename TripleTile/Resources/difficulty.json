@@ -1,0 +1,34 @@
+{
+  "_comment": "TripleTile difficulty curve. Five dials scale with level N. Each dial is clamped so boards still fit on a phone. Edit freely without touching Swift — DifficultyCurve.swift loads this at startup and falls back to compiled defaults if it can't decode.",
+  "_tuning_notes": "Bumped trayslot defaults from 7/8 to 8/9 and slowed icon-type growth (perStepN 3→4) so early-mid levels don't lock out before the player has any chance to match.",
+  "traySlots": {
+    "easyLevels": 5,
+    "easyValue": 9,
+    "standardValue": 8
+  },
+  "numIconTypes": {
+    "base": 3,
+    "perStepN": 4,
+    "max": 12
+  },
+  "numGroups": {
+    "iconTypeMultiplier": 2,
+    "linearN": 1,
+    "max": 50
+  },
+  "numLayers": {
+    "base": 2,
+    "perStepN": 4,
+    "max": 9
+  },
+  "overlapDensity": {
+    "base": 0.30,
+    "perLevel": 0.03,
+    "max": 0.92
+  },
+  "eventChance": {
+    "startsAtLevel": 4,
+    "perLevel": 0.05,
+    "max": 0.70
+  }
+}
